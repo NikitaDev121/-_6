@@ -1,0 +1,4 @@
+faker>=25.0.0
+pytest>=8.0.0
+mkdocs>=1.6.0
+mkdocstrings>=0.25.0

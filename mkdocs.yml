@@ -1,0 +1,9 @@
+site_name: User Access Analyzer
+nav:
+  - Home: index.md
+  - API Reference:
+      - Data Generator: api/data_generator.md
+      - Access Manager: api/access_manager.md
+theme: readthedocs
+plugins:
+  - mkdocstrings
